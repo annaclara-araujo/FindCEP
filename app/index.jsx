@@ -1,6 +1,7 @@
 
 import { Text, View, StyleSheet, ImageBackground, Image } from "react-native";
-import { Input } from "../components/input/input";
+import { Input } from "../components/input/input"
+import { Botao } from "../components/botao/botao"
 
 export default function Index() {
   return (
@@ -14,9 +15,10 @@ export default function Index() {
       <View style={styles.container}>
         {/* 2.1. Titulo */}
         <Text style={styles.titulo}>Consulte seu CEP</Text>
-        <Input/>
         {/* 2.2. Input */}
+        <Input/>
         {/* 2.3. Botao */}
+        <Botao tituloBotao='Consultar'/>
       </View>
 
 
